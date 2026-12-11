@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-# Date: 25-11-2026
+# Date: 26-09-2026
 # AIM
 To develop a Django application to store and retrieve data from a bank loan database using Object Relational Mapping(ORM).
 
